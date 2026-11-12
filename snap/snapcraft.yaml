@@ -52,6 +52,8 @@ apps:
       - removable-media
       - network
       - network-bind
+    environment:
+      XDG_CONFIG_HOME: $SNAP_USER_DATA/.config
 
 parts:
   qrcp:
